@@ -15,3 +15,6 @@ venv/
 # OS / Editor
 .DS_Store
 Thumbs.db
+
+# External reference repositories (keep locally, do not track)
+resources/code/
