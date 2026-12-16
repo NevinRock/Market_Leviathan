@@ -1,0 +1,17 @@
+# Frontend dependencies & build artifacts
+node_modules/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
